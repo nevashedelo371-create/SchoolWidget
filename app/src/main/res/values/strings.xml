@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SchoolWidget</string>
+    <string name="w_today">SchoolWidget: Сегодня</string>
+    <string name="w_next">SchoolWidget: Следующий урок</string>
+    <string name="w_week">SchoolWidget: Неделя</string>
+    <string name="w_weekend">SchoolWidget: Выходные</string>
+    <string name="w_vacation">SchoolWidget: Каникулы</string>
+    <string name="w_homework">SchoolWidget: Домашка</string>
+    <string name="w_mini">SchoolWidget: Мини</string>
+</resources>
